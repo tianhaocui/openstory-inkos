@@ -11,12 +11,12 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@mediabunny/server": "^1.55.7",
-    "mediabunny": "^1.55.7"
+    "@mediabunny/server": "^1.66.8",
+    "mediabunny": "^1.66.8"
   },
   "devDependencies": {
-    "@types/node": "^22.10.0",
-    "typescript": "^7.0.2"
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
   },
   "trustedDependencies": [
     "node-av"
